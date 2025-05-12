@@ -1,75 +1,238 @@
-<header>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manuel d'Atelier d'Usinage - [Nom de l'entreprise]</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Styles additionnels si nécessaire */
+        body {
+            font-family: 'Inter', sans-serif; /* Police Inter par défaut */
+        }
+        h1, h2, h3 {
+            margin-top: 1.5em;
+            margin-bottom: 0.5em;
+            font-weight: 600;
+        }
+        h1 { font-size: 1.875rem; /* text-3xl */ }
+        h2 { font-size: 1.5rem; /* text-2xl */ }
+        h3 { font-size: 1.25rem; /* text-xl */ }
+        ul { list-style-type: disc; margin-left: 2em; margin-bottom: 1em; }
+        p { margin-bottom: 0.75em; line-height: 1.6; }
+        .content-section {
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background-color: #f9fafb; /* gray-50 */
+            border-radius: 0.5rem; /* rounded-lg */
+            box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06); /* shadow-md */
+        }
+        /* Style pour la table des matières (optionnel) */
+        #toc ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        #toc > ul > li > a {
+            font-weight: bold;
+        }
+        #toc ul ul {
+            margin-left: 1.5em;
+            margin-top: 0.25em;
+            margin-bottom: 0.5em;
+        }
+         #toc a {
+            text-decoration: none;
+            color: #2563eb; /* blue-600 */
+        }
+         #toc a:hover {
+            text-decoration: underline;
+        }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body class="bg-gray-100 p-4 md:p-8">
 
-<!--
-  <<< Author notes: Course header >>>
-  Include a 1280×640 image, course title in sentence case, and a concise description in emphasis.
-  In your repository settings: enable template repository, add your 1280×640 social image, auto delete head branches.
-  Add your open source license, GitHub uses MIT license.
--->
+    <div class="max-w-4xl mx-auto bg-white p-6 md:p-10 rounded-lg shadow-lg">
 
-# Introduction to GitHub
+        <header class="text-center border-b pb-4 mb-6">
+            <h1 class="text-3xl font-bold text-gray-800">MANUEL D'ATELIER D'USINAGE</h1>
+            <p class="text-xl text-gray-600">[Nom de l'entreprise/Atelier]</p>
+            <p class="text-sm text-gray-500 mt-2">Version : [Numéro de version] | Date d'entrée en vigueur : [JJ/MM/AAAA]</p>
+        </header>
 
-_Get started using GitHub in less than an hour._
+        <nav id="toc" class="mb-8 p-4 bg-blue-50 rounded-md border border-blue-200">
+            <h2 class="text-xl font-semibold mb-3 text-blue-800">Table des Matières</h2>
+            <ul>
+                <li><a href="#introduction">1. Introduction</a>
+                    <ul>
+                        <li><a href="#intro-objectif">1.1. Objectif du Manuel</a></li>
+                        <li><a href="#intro-champ">1.2. Champ d'Application</a></li>
+                        <li><a href="#intro-responsabilites">1.3. Responsabilités</a></li>
+                        </ul>
+                </li>
+                <li><a href="#regles-generales">2. Règles Générales et Organisation</a></li>
+                <li><a href="#securite">3. Sécurité et Santé au Travail</a>
+                     <ul>
+                        <li><a href="#secu-principes">3.1. Principes Fondamentaux</a></li>
+                        <li><a href="#secu-epi">3.2. Équipements de Protection Individuelle (EPI)</a></li>
+                        <li><a href="#secu-machines">3.3. Sécurité Machines</a></li>
+                        </ul>
+                </li>
+                 <li><a href="#procedures-op">4. Procédures Opérationnelles Standard (POS)</a>
+                     <ul>
+                        <li><a href="#pos-tours">4.1. Tours</a></li>
+                        <li><a href="#pos-fraiseuses">4.2. Fraiseuses</a></li>
+                         </ul>
+                </li>
+                <li><a href="#gestion-outillage">5. Gestion de l'Outillage</a></li>
+                <li><a href="#gestion-matieres">6. Gestion des Matières Premières</a></li>
+                <li><a href="#qualite-controle">7. Qualité et Contrôle Métrologique</a></li>
+                <li><a href="#maintenance">8. Maintenance de Premier Niveau</a></li>
+                <li><a href="#urgence">9. Procédures d'Urgence</a></li>
+                <li><a href="#annexes">10. Annexes</a></li>
+            </ul>
+            </nav>
 
-</header>
+        <section id="introduction" class="content-section">
+            <h2 class="border-b pb-2 mb-4">1. Introduction</h2>
 
-<!--
-  <<< Author notes: Step 1 >>>
-  Choose 3-5 steps for your course.
-  The first step is always the hardest, so pick something easy!
-  Link to docs.github.com for further explanations.
-  Encourage users to open new tabs for steps!
--->
+            <h3 id="intro-objectif">1.1. Objectif du Manuel</h3>
+            <p>[Décrire ici le but principal de ce manuel : sécurité, qualité, standardisation, formation...]</p>
 
-## Step 1: Create a branch
+            <h3 id="intro-champ">1.2. Champ d'Application</h3>
+            <p>[Préciser à qui s'adresse ce manuel (tous les employés, opérateurs, etc.) et quelles activités/zones il couvre.]</p>
 
-_Welcome to "Introduction to GitHub"! :wave:_
+            <h3 id="intro-responsabilites">1.3. Responsabilités</h3>
+            <p>[Définir les responsabilités de la direction, des superviseurs, des opérateurs concernant l'application de ce manuel.]</p>
 
-**What is GitHub?**: GitHub is a collaboration platform that uses _[Git](https://docs.github.com/get-started/quickstart/github-glossary#git)_ for versioning. GitHub is a popular place to share and contribute to [open-source](https://docs.github.com/get-started/quickstart/github-glossary#open-source) software.
-<br>:tv: [Video: What is GitHub?](https://www.youtube.com/watch?v=pBy1zgt0XPc)
+             <p>[...]</p>
+        </section>
 
-**What is a repository?**: A _[repository](https://docs.github.com/get-started/quickstart/github-glossary#repository)_ is a project containing files and folders. A repository tracks versions of files and folders. For more information, see "[About repositories](https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories)" from GitHub Docs.
+        <section id="regles-generales" class="content-section">
+            <h2 class="border-b pb-2 mb-4">2. Règles Générales et Organisation de l'Atelier</h2>
+            <h3>2.1. Horaires de Travail</h3>
+            <p>[Indiquer les horaires standards, pauses, etc.]</p>
+            <h3>2.2. Plan de l'Atelier et Zones de Travail</h3>
+            <p>[Décrire l'organisation spatiale ou insérer un lien/image du plan. Définir les zones spécifiques.]</p>
+            <h3>2.3. Ordre et Propreté (Méthode 5S ou similaire)</h3>
+            <p>[Expliquer les attentes en matière de rangement, nettoyage des postes de travail et de l'atelier.]</p>
+            <p>[...]</p>
+        </section>
 
-**What is a branch?**: A _[branch](https://docs.github.com/en/get-started/quickstart/github-glossary#branch)_ is a parallel version of your repository. By default, your repository has one branch named `main` and it is considered to be the definitive branch. Creating additional branches allows you to copy the `main` branch of your repository and safely make any changes without disrupting the main project. Many people use branches to work on specific features without affecting any other parts of the project.
+        <section id="securite" class="content-section">
+            <h2 class="border-b pb-2 mb-4 text-red-700">3. Sécurité et Santé au Travail (SECTION CRITIQUE)</h2>
 
-Branches allow you to separate your work from the `main` branch. In other words, everyone's work is safe while you contribute. For more information, see "[About branches](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-branches)".
+            <h3 id="secu-principes">3.1. Principes Fondamentaux de Sécurité</h3>
+            <p>[Énoncer les règles d'or de la sécurité dans l'atelier.]</p>
 
-**What is a profile README?**: A _[profile README](https://docs.github.com/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme)_ is essentially an "About me" section on your GitHub profile where you can share information about yourself with the community on GitHub.com. GitHub shows your profile README at the top of your profile page. For more information, see "[Managing your profile README](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme)".
+            <h3 id="secu-epi">3.2. Équipements de Protection Individuelle (EPI)</h3>
+            <p>Les EPI suivants sont obligatoires en permanence dans l'atelier :</p>
+            <ul>
+                <li>Lunettes de sécurité</li>
+                <li>Chaussures de sécurité</li>
+                <li>Vêtements de travail adaptés (pas amples)</li>
+            </ul>
+            <p>EPI spécifiques selon les tâches :</p>
+            <ul>
+                <li>Protections auditives (zones bruyantes, utilisation de certains outils)</li>
+                <li>Gants (types spécifiques pour manutention, manipulation produits chimiques - **Attention : Interdiction de porter des gants près des pièces tournantes des machines !**)</li>
+                <li>Masques respiratoires (si nécessaire)</li>
+                 </ul>
+            <p>[Décrire où obtenir les EPI, comment les entretenir, quand les remplacer.]</p>
 
-![profile-readme-example](/images/profile-readme-example.png)
+            <h3 id="secu-machines">3.3. Sécurité Machines</h3>
+            <ul>
+                <li>Utilisation systématique des protecteurs et carters.</li>
+                <li>Localisation et connaissance des arrêts d'urgence.</li>
+                <li>Procédure de consignation (LOTO) obligatoire avant toute intervention (maintenance, nettoyage, déblocage). [Détailler la procédure ou faire référence à une procédure séparée].</li>
+                <li>Interdiction de laisser une machine sans surveillance en fonctionnement.</li>
+                 </ul>
+             <p>[Détailler la manutention, produits chimiques, incendie, risques électriques, premiers secours...]</p>
+        </section>
 
-### :keyboard: Activity: Your first branch
+        <section id="procedures-op" class="content-section">
+            <h2 class="border-b pb-2 mb-4">4. Procédures Opérationnelles Standard (POS) par Type de Machine</h2>
 
-1. Open a new browser tab and navigate to your newly made repository. Then, work on the steps in your second tab while you read the instructions in this tab.
-2. Navigate to the **< > Code** tab in the header menu of your repository.
+            <h3 id="pos-tours">4.1. Tours (Conventionnels et/ou CNC)</h3>
+            <h4>4.1.1. Description et Commandes</h4>
+            <p>[Description générale, localisation des commandes principales.]</p>
+            <h4>4.1.2. Contrôles avant démarrage</h4>
+            <p>[Liste des vérifications à faire avant de mettre la machine sous tension.]</p>
+            <h4>4.1.3. Montage Pièce</h4>
+            <p>[Instructions pour mandrins, pinces, entre-pointes. Sécurité du montage.]</p>
+            <h4>4.1.4. Montage Outils</h4>
+            <p>[Instructions pour la tourelle, porte-outils. Réglage de la hauteur.]</p>
+            <h4>4.1.5. Paramètres de Coupe</h4>
+            <p>[Comment sélectionner Vc, f, ap. Référence aux tableaux/abaques.]</p>
+            <p>[Détailler les opérations, arrosage, contrôles, arrêt, spécificités CNC...]</p>
 
-   ![code-tab](/images/code-tab.png)
+            <h3 id="pos-fraiseuses">4.2. Fraiseuses (Conventionnelles et/ou CNC)</h3>
+            <p>[Structure similaire à 4.1, adaptée au fraisage : étaux, bridage, montage outils, types de fraises, opérations spécifiques...]</p>
 
-3. Click on the **main** branch drop-down.
+            <p>[...]</p>
+        </section>
 
-   ![main-branch-dropdown](/images/main-branch-dropdown.png)
+        <section id="gestion-outillage" class="content-section">
+            <h2 class="border-b pb-2 mb-4">5. Gestion de l'Outillage</h2>
+            <p>[Décrire le processus de stockage, demande, retour, sélection, montage, inspection et gestion des outils coupants et porte-outils.]</p>
+            <p>[...]</p>
+        </section>
 
-4. In the field, name your branch `my-first-branch`. In this case, the name must be `my-first-branch` to trigger the course workflow.
-5. Click **Create branch: my-first-branch** to create your branch.
+        <section id="gestion-matieres" class="content-section">
+            <h2 class="border-b pb-2 mb-4">6. Gestion des Matières Premières</h2>
+            <p>[Décrire la réception, identification, stockage, traçabilité, débit et gestion des chutes.]</p>
+            <p>[...]</p>
+        </section>
 
-   ![create-branch-button](/images/create-branch-button.png)
+        <section id="qualite-controle" class="content-section">
+            <h2 class="border-b pb-2 mb-4">7. Qualité et Contrôle Métrologique</h2>
+            <h3>7.1. Lecture de Plans et Spécifications</h3>
+            <p>[Importance de la compréhension des plans, tolérances, états de surface.]</p>
+            <h3>7.2. Utilisation des Instruments de Mesure</h3>
+            <p>[Instructions pour pied à coulisse, micromètre, comparateur, etc. Précautions d'emploi.]</p>
+            <h3>7.3. Calibration et Vérification</h3>
+            <p>[Qui est responsable ? Fréquence ?]</p>
+            <h3>7.4. Procédures de Contrôle</h3>
+            <p>[Autocontrôle, contrôle première pièce, contrôles volants, contrôle final.]</p>
+            <h3>7.5. Enregistrement des contrôles</h3>
+            <p>[Utilisation des fiches suiveuses, rapports.]</p>
+             <h3>7.6. Traitement des Non-Conformités</h3>
+            <p>[Procédure à suivre en cas de détection de pièce non conforme.]</p>
+            <p>[...]</p>
+        </section>
 
-   The branch will automatically switch to the one you have just created.
-   The **main** branch drop-down bar will reflect your new branch and display the new branch name.
+        <section id="maintenance" class="content-section">
+            <h2 class="border-b pb-2 mb-4">8. Maintenance de Premier Niveau</h2>
+            <p>[Décrire les tâches de maintenance préventive à la charge de l'opérateur : nettoyage, niveaux, graissage de base, inspection visuelle.]</p>
+            <p>[Procédure de signalement des pannes.]</p>
+            <p>[...]</p>
+        </section>
 
-6. Wait about 20 seconds then refresh this page (the one you're following instructions from). [GitHub Actions](https://docs.github.com/en/actions) will automatically update to the next step.
+        <section id="urgence" class="content-section">
+            <h2 class="border-b pb-2 mb-4 text-red-700">9. Procédures d'Urgence</h2>
+            <p>[Détailler la conduite à tenir en cas d'accident, incendie, déversement, panne majeure, coupure de courant.]</p>
+            <p>[Inclure les numéros d'urgence et contacts clés.]</p>
+            <p>[...]</p>
+        </section>
 
-<footer>
+        <section id="annexes" class="content-section">
+            <h2 class="border-b pb-2 mb-4">10. Annexes</h2>
+            <p>[Lister ici les documents ou informations complémentaires : glossaire, tableaux de coupe, exemples de fiches, plan, liste EPI, FDS... Vous pouvez créer des liens vers d'autres fichiers si nécessaire.]</p>
+            <ul>
+                <li>10.1. Glossaire</li>
+                <li>10.2. Tableaux de coupe (ou lien vers)</li>
+                <li>10.3. Exemples de fiches</li>
+                <li>10.4. Plan de l'atelier (ou lien vers)</li>
+                 </ul>
+        </section>
 
-<!--
-  <<< Author notes: Footer >>>
-  Add a link to get support, GitHub status page, code of conduct, license link.
--->
+        <footer class="text-center text-sm text-gray-500 mt-10 pt-4 border-t">
+            Manuel d'Atelier d'Usinage - [Nom de l'entreprise] | Dernière révision : [Date]
+        </footer>
 
----
+    </div>
 
-Get help: [Post in our discussion board](https://github.com/orgs/skills/discussions/categories/introduction-to-github) &bull; [Review the GitHub status page](https://www.githubstatus.com/)
-
-&copy; 2024 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
-
-</footer>
+</body>
+</html>
